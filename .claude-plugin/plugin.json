@@ -1,0 +1,13 @@
+{
+  "name": "islamify",
+  "version": "1.0.0",
+  "description": "Verified Qur'an (Uthmani + 9 translations), Medina Mushaf pages, Hifz helpers, 10 classical Hadith collections & 4,900+ scholarly works via Islamify.ai MCP.",
+  "author": {
+    "name": "EMAD gUG (Islamify.ai)",
+    "url": "https://islamify.ai"
+  },
+  "homepage": "https://islamify.ai/mcp-api",
+  "repository": "https://github.com/Islamify-ai/islamify-deepseek-plugin",
+  "license": "MIT",
+  "keywords": ["dsh-plugin", "deepseek", "mcp", "quran", "hadith", "islamic-sources"]
+}
